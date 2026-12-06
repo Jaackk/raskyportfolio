@@ -4,13 +4,13 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>Rasky: Jack Ormondroyd — hospitality, music and software</title>
-    <meta name="description" content="Jack Ormondroyd, aka Rasky. Hospitality by trade; songs as Raskyjack, software for hospitality, and Raskys, a venue in the making." />
+    <meta name="description" content="Jack Ormondroyd, aka Rasky. Independent creative portfolio spanning software, games, music and hospitality concept design." />
     <link rel="canonical" href="https://raskyjack.com/" />
     <meta name="theme-color" content="#f3eee5" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Rasky" />
     <meta property="og:title" content="Rasky: Jack Ormondroyd" />
-    <meta property="og:description" content="Hospitality by trade. Songs, software and a venue of my own in the making." />
+    <meta property="og:description" content="Independent creative work across software, music and hospitality concepts." />
     <meta property="og:url" content="https://raskyjack.com/" />
     <meta property="og:image" content="https://raskyjack.com/assets/og/rasky-og.jpg" />
     <meta property="og:image:width" content="1200" />
@@ -29,7 +29,16 @@
       #about .cv-options p { margin: 6px 0 0; font-size: 0.95rem; color: var(--ink-2); }
       #building .game-note { margin-top: 32px; max-width: 44em; }
       #building .game-note p { margin: 12px 0; color: var(--ink-2); }
-    </style>
+    /* Portfolio preview refinements */
+:root { --paper:#f7f4ee; --paper-2:#eeeae2; --ink:#20251f; --ink-2:#454c43; --ink-3:#656d62; --night:#151b17; --neon:#c98e64; --neon-soft:#e0b38d; }
+.hero .display { font-size:clamp(2.7rem,5.6vw,5.8rem); line-height:1.02; }
+.hero .lede { max-width:38em; }
+.hero-photo img,.concept-figure img,.music-photo img,.about-photo img { border-radius:5px; }
+.tag { white-space:normal; }
+.feature-copy p { line-height:1.7; }
+.worlds a { transition:background .2s ease; }
+.worlds a:hover { background:rgba(120,120,100,.06); }
+</style>
     <link rel="stylesheet" href="/theatre/invitation.css?v=20261009i" />
     <script>document.documentElement.classList.add("js");</script>
     <script type="application/ld+json">
@@ -57,7 +66,7 @@
           <a href="#building">Building</a>
           <a href="/music/">Music</a>
           <a href="#about">About</a>
-          <a class="nav-cta" href="#contact">Say hello</a>
+          <a class="nav-cta" href="#contact">Get in touch</a>
         </nav>
         <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu" data-menu-open>
           Menu <span class="bars" aria-hidden="true"></span>
@@ -71,11 +80,11 @@
         <button class="menu-close" type="button" data-menu-close>Close <span class="x" aria-hidden="true"></span></button>
       </div>
       <ol>
-        <li><a href="#raskys">Raskys <small>a venue in the making</small></a></li>
+        <li><a href="#raskys">Raskys <small>hospitality concept</small></a></li>
         <li><a href="#building">Building <small>software &amp; tools</small></a></li>
         <li><a href="/music/">Music <small>Raskyjack</small></a></li>
         <li><a href="#about">About</a></li>
-        <li><a href="#contact">Say hello</a></li>
+        <li><a href="#contact">Get in touch</a></li>
       </ol>
       <div class="menu-sheet__foot">
         <a href="mailto:hello@raskyjack.com">hello@raskyjack.com</a>
@@ -90,8 +99,8 @@
           <div class="hero-grid">
             <div>
               <p class="kicker" data-cms="homepage.hero.label">Jack Ormondroyd, aka Rasky</p>
-              <h1 class="display" id="hero-title" data-cms-rich="homepage.hero.headline">Hospitality by trade. Songs, software and a venue of my own in the <em>making</em>.</h1>
-              <p class="lede" data-cms="homepage.hero.body">I've worked in pubs, bars and restaurants for years. Outside of that I write songs and build software, and I'm planning a venue of my own. This is where all of it lives.</p>
+              <h1 class="display" id="hero-title" data-cms-rich="homepage.hero.headline">Ideas into <em>working products</em>.</h1>
+              <p class="lede" data-cms="homepage.hero.body">I develop software, interactive experiences and music, drawing on more than a decade of hospitality experience. Explore my working products, prototypes and creative concepts.</p>
               <div class="theatre-invitation" data-theatre-invitation hidden>
                 <p>Don’t feel like scrolling? <em>I’ll do the driving.</em></p>
                 <button type="button" data-theatre-launch><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1 11 6 2 11Z" fill="currentColor"/></svg> Theatre Mode</button>
@@ -109,8 +118,8 @@
           </div>
 
           <ol class="worlds" aria-label="What's here">
-            <li><a href="#raskys" data-world="raskys"><span class="num">01</span><strong>Raskys <span class="arrow" aria-hidden="true">&rarr;</span></strong><span class="desc">A venue I'm planning. Not built yet.</span></a></li>
-            <li><a href="#building" data-world="build"><span class="num">02</span><strong>Building <span class="arrow" aria-hidden="true">&rarr;</span></strong><span class="desc">Software, mostly for hospitality.</span></a></li>
+            <li><a href="#raskys" data-world="raskys"><span class="num">01</span><strong>Raskys <span class="arrow" aria-hidden="true">&rarr;</span></strong><span class="desc">Hospitality and entertainment concept.</span></a></li>
+            <li><a href="#building" data-world="build"><span class="num">02</span><strong>Building <span class="arrow" aria-hidden="true">&rarr;</span></strong><span class="desc">Software, games and practical digital tools.</span></a></li>
             <li><a href="#music" data-world="music"><span class="num">03</span><strong>Raskyjack <span class="arrow" aria-hidden="true">&rarr;</span></strong><span class="desc">Songs I write, play and release.</span></a></li>
           </ol>
         </div>
@@ -122,9 +131,9 @@
           <div class="raskys-head">
             <div>
               <p class="kicker"><span class="num">01</span> <span data-cms="raskys.label">Raskys</span></p>
-              <h2 class="h-xl" id="raskys-title" data-cms-rich="raskys.headline">Not just somewhere to <em>drink</em>.</h2>
+              <h2 class="h-xl" id="raskys-title" data-cms-rich="raskys.headline">Exploring the art of <em>hospitality</em>.</h2>
             </div>
-            <p class="lede" data-cms="raskys.description" data-reveal>Raskys is the venue I want to open: cocktails, wine, live music and the kind of service that makes people feel remembered. It doesn't exist yet. The plan does.</p>
+            <p class="lede" data-cms="raskys.description" data-reveal>Raskys is a hospitality and entertainment concept exploring cocktails, wine, live music and thoughtful service. It is a design study, not an operating venue or committed opening.</p>
           </div>
 
           <figure class="concept-figure" data-reveal>
@@ -141,12 +150,12 @@
 
           <div class="phases">
             <div class="phase" data-reveal>
-              <p class="meta">Where it starts</p>
+              <p class="meta">Boutique concept</p>
               <h3 class="h-md">A cocktail and wine bar with a stage</h3>
-              <p>Signature cocktails, carefully chosen wine, seasonal menus, live music, DJs, tastings and mixology classes, with seating that gets people talking. One day, somewhere warm and beachside.</p>
+              <p>Signature cocktails, carefully chosen wine, seasonal menus, live music, DJs, tastings and mixology classes, with seating that gets people talking. A coastal setting is one possible design direction.</p>
             </div>
             <div class="phase" data-reveal="2">
-              <p class="meta" data-cms="raskys.vision.title">Where it could go</p>
+              <p class="meta" data-cms="raskys.vision.title">Destination concept</p>
               <h3 class="h-md">A destination</h3>
               <p data-cms="raskys.vision.description">A larger venue with a restaurant, several bars, live stages, a rooftop, boutique bowling, casino-style games and space for private events.</p>
             </div>
@@ -155,9 +164,9 @@
           <div class="menu-card" data-reveal>
             <div>
               <h3 class="h-md">From the draft menu</h3>
-              <p class="meta" style="margin-top:14px">Every drink on the Raskys list is meant to be remembered by name.</p>
+              <p class="meta" style="margin-top:14px">A sample menu developed as part of the concept.</p>
               <div class="actions">
-                <a class="link" href="/raskys/#menu">See the full menu <span class="arrow" aria-hidden="true">&rarr;</span></a>
+                <a class="link" href="/raskys/#menu">Explore the draft menu <span class="arrow" aria-hidden="true">&rarr;</span></a>
               </div>
             </div>
             <ul class="drinks">
@@ -172,7 +181,7 @@
 
           <div class="actions">
             <a class="btn btn--solid" href="/raskys/" data-cms-link="raskys.button">Explore Raskys <span class="arrow" aria-hidden="true">&rarr;</span></a>
-            <a class="link" href="/assets/docs/raskys-business-plan.pdf?v=20261009g" data-doc="raskysBusinessPlanPdf">Read the early concept plan (PDF)</a>
+            <a class="link" href="/assets/docs/raskys-business-plan.pdf?v=20261009g" data-doc="raskysBusinessPlanPdf">Read the concept study (PDF)</a>
           </div>
         </div>
       </section>
@@ -182,8 +191,8 @@
         <div class="wrap">
           <div class="section-head">
             <p class="kicker"><span class="num">02</span> Things I'm building</p>
-            <h2 class="h-xl" id="building-title">A lot of it starts on a <em>shift</em>.</h2>
-            <p class="lede">I build websites and small software tools, often for problems I've seen up close in hospitality. Some are working, some are prototypes, a couple are early ideas with a front end.</p>
+            <h2 class="h-xl" id="building-title">Practical problems. <em>Digital solutions</em>.</h2>
+            <p class="lede">A selection of working tools, interactive prototypes and development projects, with their current status clearly identified.</p>
           </div>
 
           <article class="feature feature--preorders" aria-labelledby="rockwater-title" data-reveal>
@@ -249,8 +258,8 @@
           </article>
 
           <div class="index-head">
-            <h3 class="h-md">And the rest</h3>
-            <p class="meta">Smaller tools, experiments and design work.</p>
+            <h3 class="h-md">Additional projects</h3>
+            <p class="meta">Further software, experiments and design work.</p>
           </div>
           <ul class="project-index" data-project-index>
             <li><a class="project-row" href="/etsycalc/"><h4>EtsyCalc</h4><p>A profit calculator for UK Etsy sellers: fees, shipping and the real margin.</p><span class="tag status--live">Working tool</span><span class="arrow" aria-hidden="true">&rarr;</span><img class="peek" src="/assets/optimized/etsycalc-screenshot.webp" alt="" loading="lazy" /></a></li>
@@ -342,10 +351,10 @@
           </figure>
           <div class="about-copy">
             <p class="kicker"><span class="num">04</span> About</p>
-            <h2 class="h-xl" id="about-title">Good nights are my <em>trade</em>.</h2>
-            <p>I've worked in hospitality for 10+ years, from pubs and restaurants in Suffolk to management roles on the south coast. These days I'm an assistant manager at a beachside venue in Hove. I know how to look after a room, and how to give people a good night.</p>
+            <h2 class="h-xl" id="about-title">Experience meets <em>creativity</em>.</h2>
+            <p>I've worked in hospitality for 10+ years, from pubs and restaurants in Suffolk to management roles on the south coast. My background spans venue operations, team leadership and customer experience.</p>
             <p>The rest of my time goes on making things. Music as Raskyjack, games and interactive worlds, websites and software built with AI. Some ideas come from problems I’ve met at work; others simply from wanting to create something new. And when there’s time, I write.</p>
-            <p>Raskys is where it's all heading: a venue with good drinks, live music and the kind of service I'd want to receive myself.</p>
+            <p>Raskys is one example of my interest in hospitality design and brand development.</p>
             <ul class="timeline about-details" aria-label="Background">
               <li><strong>10+ Years in Hospitality</strong><span>Experience managing restaurants, bars and hospitality venues across Suffolk and Sussex, including award-winning gastropubs and beachside venues.</span></li>
               <li><strong>Creative Media Production — Distinction</strong><span>Suffolk New College, 2016.</span></li>
@@ -367,9 +376,9 @@
       <!-- Contact --------------------------------------------------------- -->
       <section class="contact" id="contact" aria-labelledby="contact-title">
         <div class="wrap">
-          <p class="kicker">Say hello</p>
+          <p class="kicker">Get in touch</p>
           <h2 class="visually-hidden" id="contact-title">Contact</h2>
-          <p data-cms="homepage.contact.body">For Raskys, music, a project, or something that doesn't fit any of those.</p>
+          <p data-cms="homepage.contact.body">For project enquiries, collaborations and conversations about my work.</p>
           <a class="contact-mail" href="mailto:hello@raskyjack.com" data-contact-email>hello@raskyjack.com</a>
         </div>
       </section>
