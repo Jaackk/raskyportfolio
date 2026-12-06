@@ -3,15 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>Jack Ormondroyd | Software, creative technology &amp; design</title>
-    <meta name="description" content="Jack Ormondroyd, aka Rasky. Independent creative portfolio spanning software, games, music and hospitality concept design." />
+    <title>Jack Ormondroyd | Independent software &amp; digital products</title>
+    <meta name="description" content="Independent software and digital product portfolio by Jack Ormondroyd, including Raskode, Motion Desk, EtsyCalc and Shnorkscape." />
     <link rel="canonical" href="https://raskyjack.com/" />
-    <meta name="theme-color" content="#f7f4ee" />
+    <meta name="theme-color" content="#f7f9fc" />
     <meta name="robots" content="noindex, nofollow" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Rasky" />
     <meta property="og:title" content="Rasky: Jack Ormondroyd" />
-    <meta property="og:description" content="Independent creative work across software, music and hospitality concepts." />
+    <meta property="og:description" content="Independent software, digital products and original game development." />
     <meta property="og:url" content="https://raskyjack.com/" />
     <meta property="og:image" content="https://raskyjack.com/assets/og/rasky-og.jpg" />
     <meta property="og:image:width" content="1200" />
@@ -71,8 +71,78 @@ body::before { opacity:.025; }
 .contact { border-top:1px solid var(--line); }
 @media(max-width:860px){ .portfolio-feature { grid-template-columns:1fr; } .portfolio-feature .feature-media { order:0; } .portfolio-hero-actions { margin-top:22px; } .skills-grid>div { padding:14px; } .hero .display br { display:none; } }
 @media(max-width:420px){ .skills-grid { grid-template-columns:1fr; } }
+
+/* Business preview: scoped homepage layout, no impact on other products. */
+.business-preview{--paper:#fff;--paper-2:#f5f7fa;--paper-3:#e9eef5;--ink:#142033;--ink-2:#435267;--ink-3:#5e6b7d;--line:#dce3ec;--line-strong:#c5cfdd;--night:#1a273b;--neon:#346acb;--neon-soft:#92b5f7;--stage:#152033;--header-h:72px;--max:1300px;--serif:var(--sans);font-size:16px;background:#fff}
+.business-preview::before{display:none}
+.business-preview h1,.business-preview h2,.business-preview h3,.business-preview h4{font-weight:600;letter-spacing:-.035em;line-height:1.14;text-wrap:balance}
+.business-preview .display{font-size:clamp(2.65rem,5.2vw,4.65rem);line-height:1.07;letter-spacing:-.055em}
+.business-preview .h-xl{font-size:clamp(1.9rem,3.4vw,3.15rem);line-height:1.13}
+.business-preview .h-lg{font-size:clamp(1.65rem,2.6vw,2.3rem)}
+.business-preview .h-md{font-size:clamp(1.25rem,1.8vw,1.6rem)}
+.business-preview em{font-style:normal}
+.business-preview .kicker{font-size:.72rem;letter-spacing:.11em;color:#526479;margin-bottom:16px}
+.business-preview .kicker::after{display:none}
+.business-preview .on-dark .kicker,.business-preview .contact .kicker{color:#b9cae4}
+.business-preview .hero{background:linear-gradient(155deg,#fff 15%,#f0f5fc 100%);padding:calc(var(--header-h) + clamp(44px,6vw,88px)) 0 clamp(38px,5vw,60px);border-bottom:1px solid var(--line)}
+.business-preview .hero-grid{grid-template-columns:minmax(0,1fr) minmax(0,.91fr);gap:clamp(32px,5.5vw,76px);align-items:center}
+.business-preview .hero h1{max-width:11em}
+.business-preview .hero .display em{color:#2359b5}
+.business-preview .hero .lede{font-size:clamp(1.02rem,1.35vw,1.2rem);line-height:1.65;max-width:34em;margin-top:22px}
+.business-preview .site-header,.business-preview .site-header.is-solid,.business-preview .site-header.on-dark-zone,.business-preview .site-header.on-dark-zone.is-solid{background:rgba(255,255,255,.98);color:#142033;box-shadow:0 1px 0 #dce3ec;transform:none}
+.business-preview .brand-name{font-weight:600;opacity:1;font-size:.93rem}
+.business-preview .nav a{font-weight:600;font-size:.88rem}
+.business-preview .btn,.business-preview .nav .nav-cta{border-radius:7px;font-weight:600}
+.business-preview .btn--solid,.business-preview .nav .nav-cta{background:#2359b5;border-color:#2359b5;color:white}
+.business-preview .btn--solid:hover,.business-preview .nav .nav-cta:hover{background:#17438e;color:white;border-color:#17438e}
+.business-preview .on-dark .btn--solid{background:white;color:#142033;border-color:white}
+.business-preview .business-overview{background:white;border:1px solid #dce3ec;border-radius:12px;padding:clamp(16px,2.4vw,28px);box-shadow:0 14px 40px -24px #34517455;min-width:0}
+.business-preview .overview-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:0 0 16px;border-bottom:1px solid #dce3ec}
+.business-preview .overview-eyebrow{font-size:.72rem;letter-spacing:.11em;font-weight:600;color:#526479}
+.business-preview .overview-indicator{font-size:.7rem;color:#526479}
+.business-preview .overview-row{display:grid;grid-template-columns:38px minmax(0,1fr) auto;align-items:center;gap:12px;padding:18px 0;text-decoration:none;border-bottom:1px solid #e7edf4}
+.business-preview .overview-row:hover{background:#f6f9fd}
+.business-preview .overview-row strong{display:block;font-size:1rem;line-height:1.2}
+.business-preview .overview-row small{display:block;font-size:.76rem;line-height:1.4;margin-top:5px;color:#526479}
+.business-preview .product-monogram{display:grid;place-items:center;border-radius:9px;width:38px;height:38px;font-weight:600;font-size:1rem;color:white;background:#263b65}
+.business-preview .product-monogram.md{background:#474b9b}.business-preview .product-monogram.ec{background:#216851}.business-preview .product-monogram.sh{background:#525945}
+.business-preview .overview-status{font-size:.67rem;border-radius:4px;background:#edf1f7;color:#435267;padding:4px 7px;white-space:nowrap}
+.business-preview .status-public{background:#e4f3e9;color:#236342}
+.business-preview .overview-foot{font-size:.72rem;color:#5e6b7d;padding-top:16px}
+.business-preview .business-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:clamp(36px,5vw,64px);border-top:1px solid #dce3ec;padding-top:26px}
+.business-preview .business-strip div{padding-right:16px}.business-preview .business-strip span,.business-preview .strategy-grid article>span{font-size:.69rem;letter-spacing:.09em;color:#526479;font-weight:600}
+.business-preview .business-strip strong{display:block;margin:7px 0;font-size:1.04rem;color:#142033}.business-preview .business-strip p{font-size:.88rem;color:#435267;line-height:1.55}
+.business-preview .room{padding:clamp(52px,6.6vw,94px) 0}
+.business-preview .section-head{gap:8px;margin-bottom:36px}.business-preview .section-head .lede{margin-top:8px;max-width:50em;font-size:1.08rem}
+.business-preview .feature{padding:clamp(25px,3vw,42px) 0;gap:clamp(24px,4vw,60px);border-color:#dce3ec;align-items:center}
+.business-preview .portfolio-feature .shot{border:1px solid #dce3ec;background:white;box-shadow:0 12px 30px -24px #20395955;border-radius:10px;padding:9px}
+.business-preview .portfolio-feature .shot img{aspect-ratio:auto;object-fit:contain}
+.business-preview .portfolio-category{font-size:.69rem;margin:10px 0 4px}
+.business-preview .tag{letter-spacing:.04em;font-size:.7rem;line-height:1.4}
+.business-preview .feature-copy p{font-size:.98rem;line-height:1.62}
+.business-preview .business-strategy{margin-top:48px;padding:clamp(24px,3.6vw,48px);border:1px solid #dce3ec;border-radius:12px;background:#fff;scroll-margin-top:20px}
+.business-preview .strategy-head .lede{font-size:1rem;margin-top:16px;max-width:55em}
+.business-preview .strategy-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:26px}
+.business-preview .strategy-grid article{border:1px solid #dce3ec;background:#f7f9fc;padding:22px;border-radius:8px}
+.business-preview .strategy-grid h3{font-size:1.23rem;margin:10px 0}
+.business-preview .strategy-grid p{font-size:.93rem;color:#435267;line-height:1.6;margin-bottom:12px}
+.business-preview .strategy-grid small{font-size:.82rem;color:#2359b5;font-weight:600;display:block}
+.business-preview .strategy-note{font-size:.8rem;color:#5e6b7d;margin-top:20px}
+.business-preview .about-grid{grid-template-columns:minmax(0,.52fr) minmax(0,1.48fr);gap:clamp(24px,4vw,58px)}
+.business-preview .about-copy .h-xl{margin-bottom:20px}.business-preview .about-copy p{max-width:55em;font-size:1rem}
+.business-preview .about-photo{position:static}.business-preview .about-photo img{aspect-ratio:4/5;max-height:420px}
+.business-preview .skills-grid>div{background:#f7f9fc;border-color:#dce3ec}
+.business-preview .room--raskys .raskys-head{margin-bottom:24px}
+.business-preview .room--raskys .concept-figure img{max-height:420px;object-fit:cover}
+.business-preview .room--music .music-photo img{max-height:460px;object-fit:cover}
+.business-preview .contact{padding:clamp(52px,7vw,88px) 0;background:#142033}
+.business-preview .contact .h-xl{max-width:22em;margin-bottom:18px}
+.business-preview .contact-mail{font-size:clamp(1.5rem,4vw,3rem);font-weight:600;line-height:1.2}
+.business-preview .site-footer{background:#142033}
+@media(max-width:860px){.business-preview{--header-h:64px}.business-preview .hero-grid,.business-preview .about-grid{grid-template-columns:minmax(0,1fr)}.business-preview .about-photo{max-width:300px}.business-preview .hero h1{max-width:14em}.business-preview .business-strip{gap:14px}.business-preview .hero .display br{display:none}}
+@media(max-width:600px){.business-preview .business-strip,.business-preview .strategy-grid{grid-template-columns:minmax(0,1fr)}.business-preview .business-strip div{border-bottom:1px solid #dce3ec;padding:0 0 14px}.business-preview .overview-row{grid-template-columns:32px minmax(0,1fr) auto;gap:8px}.business-preview .product-monogram{width:32px;height:32px}.business-preview .overview-status{font-size:.61rem;padding:3px 5px}.business-preview .overview-row small{font-size:.68rem}.business-preview .overview-head{align-items:flex-start}.business-preview .about-photo{max-width:210px}}
+@media(prefers-reduced-motion:reduce){.business-preview *{scroll-behavior:auto!important}}
 </style>
-    <link rel="stylesheet" href="/theatre/invitation.css?v=20261009i" />
     <script>document.documentElement.classList.add("js");</script>
     <script type="application/ld+json">
       {
@@ -85,7 +155,7 @@ body::before { opacity:.025; }
       }
     </script>
   </head>
-  <body>
+  <body class="business-preview">
     <a class="skip-link" href="#main">Skip to content</a>
 
     <header class="site-header" data-header>
@@ -95,11 +165,11 @@ body::before { opacity:.025; }
           <span class="brand-name">Jack Ormondroyd</span>
         </a>
         <nav class="nav" aria-label="Primary">
-          <a href="#building">Portfolio</a>
-          <a href="#raskys">Concepts</a>
-          <a href="/music/">Music</a>
-          <a href="#about">Skills &amp; about</a>
-          <a class="nav-cta" href="#contact">Get in touch</a>
+          <a href="#building">Products</a>
+          <a href="#strategy">Strategy</a>
+          <a href="#about">About</a>
+          <a href="#raskys">Creative work</a>
+          <a class="nav-cta" href="#contact">Business enquiries</a>
         </nav>
         <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu" data-menu-open>
           Menu <span class="bars" aria-hidden="true"></span>
@@ -113,11 +183,11 @@ body::before { opacity:.025; }
         <button class="menu-close" type="button" data-menu-close>Close <span class="x" aria-hidden="true"></span></button>
       </div>
       <ol>
-        <li><a href="#building">Portfolio <small>software &amp; games</small></a></li>
-        <li><a href="#raskys">Concepts <small>hospitality &amp; design</small></a></li>
-        <li><a href="/music/">Music <small>Raskyjack</small></a></li>
-        <li><a href="#about">Skills &amp; about</a></li>
-        <li><a href="#contact">Get in touch</a></li>
+        <li><a href="#building">Products <small>software &amp; games</small></a></li>
+        <li><a href="#strategy">Strategy <small>product development</small></a></li>
+        <li><a href="#about">About <small>experience &amp; capabilities</small></a></li>
+        <li><a href="#raskys">Creative work <small>design &amp; music</small></a></li>
+        <li><a href="#contact">Business enquiries</a></li>
       </ol>
       <div class="menu-sheet__foot">
         <a href="mailto:hello@raskyjack.com">hello@raskyjack.com</a>
@@ -131,31 +201,22 @@ body::before { opacity:.025; }
         <div class="wrap">
           <div class="hero-grid">
             <div>
-              <p class="kicker" data-cms="homepage.hero.label">Independent portfolio &middot; Jack Ormondroyd</p>
-              <h1 class="display" id="hero-title" data-cms-rich="homepage.hero.headline">Independent software.<br />Creative technology.<br /><em>Original worlds.</em></h1>
-              <p class="lede" data-cms="homepage.hero.body">I build independent digital products, creative tools and games, combining product design, AI-assisted development and hands-on testing. My focus is turning useful working software into products people can rely on.</p>
-              <div class="actions portfolio-hero-actions"><a class="btn btn--solid" href="#building">Explore selected work <span class="arrow" aria-hidden="true">&rarr;</span></a><a class="btn" href="#about">Skills &amp; background</a></div>
-              <div class="theatre-invitation" data-theatre-invitation hidden>
-                <p>Don’t feel like scrolling? <em>I’ll do the driving.</em></p>
-                <button type="button" data-theatre-launch><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1 11 6 2 11Z" fill="currentColor"/></svg> Theatre Mode</button>
-                <small>Under two minutes · Best with sound · Take control whenever you like.</small>
-                <span class="visually-hidden" role="status" data-theatre-loading></span>
-              </div>
+              <p class="kicker" data-cms="homepage.hero.label">JACK ORMONDROYD / INDEPENDENT PRODUCT DEVELOPMENT</p>
+              <h1 class="display" id="hero-title" data-cms-rich="homepage.hero.headline">Building independent<br />digital <em>products.</em></h1>
+              <p class="lede" data-cms="homepage.hero.body">I develop software for real workflows, from AI development and creator tools to e-commerce utilities and original games. My focus is improving working products, validating demand and building a sustainable digital business.</p>
+              <div class="actions portfolio-hero-actions"><a class="btn btn--solid" href="#building">Explore products <span class="arrow" aria-hidden="true">&rarr;</span></a><a class="btn" href="#contact">Discuss opportunities</a></div>
             </div>
-            <figure class="hero-photo" data-reveal>
-              <picture>
-                <source type="image/webp" srcset="/assets/photo/jack-live-lamps-720.webp 720w, /assets/photo/jack-live-lamps-full.webp 853w" sizes="(max-width: 860px) 100vw, 30vw" />
-                <img src="/assets/photo/jack-live-lamps-720.jpg" srcset="/assets/photo/jack-live-lamps-720.jpg 720w, /assets/photo/jack-live-lamps-full.jpg 853w" sizes="(max-width: 860px) 100vw, 30vw" width="720" height="1080" alt="Jack playing a sunburst electric guitar on stage under warm hanging lamps" fetchpriority="high" />
-              </picture>
-              <figcaption class="caption">Playing live as Raskyjack.</figcaption>
-            </figure>
+            <aside class="business-overview" aria-label="Product portfolio overview">
+              <div class="overview-head"><span class="overview-eyebrow">PRODUCT PORTFOLIO</span><span class="overview-indicator">Independent development</span></div>
+              <a class="overview-row" href="/raskode/"><span class="product-monogram rk">R</span><span><strong>Raskode</strong><small>AI development workspace · Windows</small></span><span class="overview-status">In development</span></a>
+              <a class="overview-row" href="/motiondesk/"><span class="product-monogram md">M</span><span><strong>Motion Desk</strong><small>Creator workspace · macOS</small></span><span class="overview-status">Pre-release</span></a>
+              <a class="overview-row" href="/etsycalc/"><span class="product-monogram ec">E</span><span><strong>EtsyCalc</strong><small>Seller utility · Web</small></span><span class="overview-status status-public">Live</span></a>
+              <a class="overview-row" href="/shnorkgame/"><span class="product-monogram sh">S</span><span><strong>Shnorkscape</strong><small>Original fantasy game · Unity</small></span><span class="overview-status">In development</span></a>
+              <div class="overview-foot">Product design · Development · Testing · Distribution</div>
+            </aside>
           </div>
 
-          <ol class="worlds" aria-label="What's here">
-            <li><a href="#building" data-world="build"><span class="num">01</span><strong>Portfolio <span class="arrow" aria-hidden="true">&rarr;</span></strong><span class="desc">Working tools, game development and prototypes.</span></a></li>
-            <li><a href="#raskys" data-world="raskys"><span class="num">02</span><strong>Concepts <span class="arrow" aria-hidden="true">&rarr;</span></strong><span class="desc">Raskys: hospitality and entertainment design.</span></a></li>
-            <li><a href="#music" data-world="music"><span class="num">03</span><strong>Raskyjack <span class="arrow" aria-hidden="true">&rarr;</span></strong><span class="desc">Songs I write, play and release.</span></a></li>
-          </ol>
+          <div class="business-strip" aria-label="Business principles"><div><span>01 / PRODUCT</span><strong>Useful by design</strong><p>Start with practical problems and working software.</p></div><div><span>02 / VALIDATION</span><strong>Evidence before expansion</strong><p>Independent testing and demand validation before scaling.</p></div><div><span>03 / DISTRIBUTION</span><strong>Digital-first delivery</strong><p>Explore self-service sales, low operating costs and sustainable growth.</p></div></div>
         </div>
       </section>
 
@@ -163,9 +224,9 @@ body::before { opacity:.025; }
       <section class="room room--paper-2" id="building" aria-labelledby="building-title">
         <div class="wrap">
           <div class="section-head">
-            <p class="kicker"><span class="num">01</span> Selected work</p>
-            <h2 class="h-xl" id="building-title">From idea to <em>implementation</em>.</h2>
-            <p class="lede">My current product focus is Raskode, Motion Desk and EtsyCalc, alongside the long-term development of Shnorkscape. Each is presented at its actual stage of development; commercial plans are not launch announcements.</p>
+            <p class="kicker"><span class="num">01</span> Product portfolio</p>
+            <h2 class="h-xl" id="building-title">Core product portfolio.</h2>
+            <p class="lede">Four core products across developer productivity, creator workflows, online selling and interactive entertainment. Current development stages are indicated for each product.</p>
           </div>
 
           <article class="feature portfolio-feature" aria-labelledby="raskode-feature-title" data-reveal>
@@ -210,12 +271,12 @@ body::before { opacity:.025; }
               <figcaption class="caption">Guest ordering &amp; staff workspace &middot; Demonstration views &middot; Tap to enlarge</figcaption>
             </figure>
             <div class="feature-copy">
-              <span class="tag status--live">Working site &middot; staff login</span>
+              <span class="tag status--proto">Browser-based prototype</span>
               <h3 class="h-lg" id="rockwater-title">Event pre-orders</h3>
-              <p>Guests choose dishes and note allergies; staff get every order in one place, with kitchen and service summaries.</p>
+              <p>A guest meal-choice and staff summary prototype for group events. Shared production storage and access controls still need development.</p>
               <p>Built from the email and spreadsheet juggling I saw on shift, with guest ordering, event setup and a workspace for the venue team.</p>
               <div class="actions">
-                <a class="link" href="/rockwaterpreorders/">Visit the site <span class="arrow" aria-hidden="true">&rarr;</span></a>
+                <a class="link" href="/rockwaterpreorders/">View the prototype <span class="arrow" aria-hidden="true">&rarr;</span></a>
               </div>
             </div>
           </article>
@@ -270,11 +331,54 @@ body::before { opacity:.025; }
             <li><a class="project-row" href="/raskode/"><h4>Raskode</h4><p>A unified Windows workspace for AI development applications, projects and sessions.</p><span class="tag status--wip">In progress</span><span class="arrow" aria-hidden="true">&rarr;</span></a></li>
             <li><a class="project-row" href="/design/"><h4>Design work</h4><p>Branding, menus and websites, including everything on this site.</p><span class="tag status--design">Design</span><span class="arrow" aria-hidden="true">&rarr;</span><img class="peek" src="/assets/optimized/raskys-cocktail-menu.webp" alt="" loading="lazy" /></a></li>
           </ul>
-          <article class="game-note" aria-labelledby="game-note-title">
-            <h3 class="h-md" id="game-note-title">Building products, not just prototypes.</h3>
-            <p>I combine creative direction, product design and AI-assisted development to build software that solves practical problems. My current focus is improving existing products, validating their usefulness with independent users and developing sustainable ways to distribute them.</p>
-            <a class="link" href="/assets/docs/Jack_Ormondroyd_Creative_Technology_CV.pdf">View Creative Technology &amp; Games CV (PDF)</a>
-          </article>
+          <section class="business-strategy" id="strategy" aria-labelledby="strategy-title">
+            <div class="strategy-head"><p class="kicker">Commercial direction</p><h2 class="h-xl" id="strategy-title">From product development to sustainable business.</h2><p class="lede">The strategy is to improve existing software, validate its value with independent users and select business models appropriate to each product.</p></div>
+            <div class="strategy-grid">
+              <article><span>01 / FLAGSHIP</span><h3>Raskode</h3><p>Strengthen native application integration, project context and the Neural Core experience; validate against alternative AI workspaces.</p><small>Explore paid desktop licensing after beta testing.</small></article>
+              <article><span>02 / CREATOR SOFTWARE</span><h3>Motion Desk</h3><p>Refine the existing macOS application, unify media and campaign workflows, and test demand among independent creators.</p><small>Explore self-service desktop purchases.</small></article>
+              <article><span>03 / WEB UTILITIES</span><h3>EtsyCalc</h3><p>Grow the existing free tool through discoverability, reliable calculations and useful complementary seller resources.</p><small>Explore advertising and optional paid resources.</small></article>
+              <article><span>04 / ORIGINAL IP</span><h3>Shnorkscape</h3><p>Continue developing and testing the original fantasy game and its supporting technology without rushing a public release.</p><small>Explore suitable game distribution after release readiness.</small></article>
+            </div><p class="strategy-note">Commercialisation is a development objective. No revenue, customer traction, valuation or release-date claims are implied.</p>
+          </section>
+        </div>
+      </section>
+
+      <!-- About ----------------------------------------------------------- -->
+      <section class="room" id="about" aria-labelledby="about-title">
+        <div class="wrap about-grid">
+          <figure class="about-photo" data-reveal>
+            <picture>
+              <source type="image/webp" srcset="/assets/photo/jack-live-close-720.webp 720w, /assets/photo/jack-live-close-full.webp 853w" sizes="(max-width: 860px) 100vw, 30vw" />
+              <img src="/assets/photo/jack-live-close-720.jpg" width="720" height="1080" loading="lazy" decoding="async" alt="Close-up of Jack mid-song, tattooed forearm across a sunburst guitar, lit in blue and amber" />
+            </picture>
+          </figure>
+          <div class="about-copy">
+            <p class="kicker">Founder profile &amp; capabilities</p>
+            <h2 class="h-xl" id="about-title">Product design and technical execution.</h2>
+            <p>My background combines creative media production, over a decade of hospitality experience and independent technology development. I draw on real operational problems when designing practical digital products.</p>
+            <p>My work spans product design, AI-assisted software development, Unity game development, web interfaces, music and writing. I define the product direction, coordinate development tools, test builds and refine the results.</p>
+            <p>My approach is to move from a clear problem to a working product, test it in real workflows and refine it. My ambition is to develop a sustainable independent software and creative business, grounded in useful products rather than speculative promises.</p>
+            <div class="skills-grid" aria-label="Core capabilities">
+              <div><span>01 / Product</span><strong>Product &amp; UX design</strong><p>Requirements, interface design, workflows and prototypes.</p></div>
+              <div><span>02 / Technology</span><strong>AI-assisted development</strong><p>Web tools, native app prototypes, Unity and development automation.</p></div>
+              <div><span>03 / Delivery</span><strong>Testing &amp; release</strong><p>Iterative QA, version control, deployment and update tooling.</p></div>
+              <div><span>04 / Creative</span><strong>Brand &amp; media</strong><p>Visual identity, music production, writing and worldbuilding.</p></div>
+            </div>
+            <ul class="timeline about-details" aria-label="Background">
+              <li><strong>10+ Years in Hospitality</strong><span>Experience managing restaurants, bars and hospitality venues across Suffolk and Sussex, including award-winning gastropubs and beachside venues.</span></li>
+              <li><strong>Creative Media Production — Distinction</strong><span>Suffolk New College, 2016.</span></li>
+            </ul>
+            <div class="actions cv-options">
+              <div>
+                <a class="link" href="/assets/docs/jack-ormondroyd-cv.pdf" data-doc="cvPdf" aria-label="Hospitality &amp; Management CV (PDF)">Hospitality &amp; Management CV</a>
+                <p>Venue operations, leadership, team development and customer experience.</p>
+              </div>
+              <div>
+                <a class="link" href="/assets/docs/Jack_Ormondroyd_Creative_Technology_CV.pdf" aria-label="Creative Technology &amp; Games CV (PDF)">Creative Technology &amp; Games CV</a>
+                <p>AI-assisted development, game creation, visual design and software testing.</p>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -300,37 +404,6 @@ body::before { opacity:.025; }
               <span>A render, not a photograph. Raskys hasn't been built.</span>
             </figcaption>
           </figure>
-
-          <div class="phases">
-            <div class="phase" data-reveal>
-              <p class="meta">Boutique concept</p>
-              <h3 class="h-md">A cocktail and wine bar with a stage</h3>
-              <p>Signature cocktails, carefully chosen wine, seasonal menus, live music, DJs, tastings and mixology classes, with seating that gets people talking. A coastal setting is one possible design direction.</p>
-            </div>
-            <div class="phase" data-reveal="2">
-              <p class="meta" data-cms="raskys.vision.title">Destination concept</p>
-              <h3 class="h-md">A destination</h3>
-              <p data-cms="raskys.vision.description">A larger venue with a restaurant, several bars, live stages, a rooftop, boutique bowling, casino-style games and space for private events.</p>
-            </div>
-          </div>
-
-          <div class="menu-card" data-reveal>
-            <div>
-              <h3 class="h-md">From the draft menu</h3>
-              <p class="meta" style="margin-top:14px">A sample menu developed as part of the concept.</p>
-              <div class="actions">
-                <a class="link" href="/raskys/#menu">Explore the draft menu <span class="arrow" aria-hidden="true">&rarr;</span></a>
-              </div>
-            </div>
-            <ul class="drinks">
-              <li><strong>Rasky Maria</strong><span>Vodka, tomato, lime, roasted red pepper, hot sauce</span></li>
-              <li><strong>Raskarita</strong><span>Silver tequila, orange liqueur, lime, fresh mango</span></li>
-              <li><strong>Ye Old Rask</strong><span>Bourbon or rye, sugar, Angostura, orange peel</span></li>
-              <li><strong>Pina Raskalada</strong><span>Coconut rum, pineapple, lime, soda</span></li>
-              <li><strong>Raskberry Delight</strong><span>Gin, raspberry liqueur, lemon, soda</span></li>
-              <li><strong>Charming Rask</strong><span>Champagne, raspberry liqueur, lemon</span></li>
-            </ul>
-          </div>
 
           <div class="actions">
             <a class="btn btn--solid" href="/raskys/" data-cms-link="raskys.button">Explore Raskys <span class="arrow" aria-hidden="true">&rarr;</span></a>
@@ -403,51 +476,12 @@ body::before { opacity:.025; }
         </div>
       </section>
 
-      <!-- About ----------------------------------------------------------- -->
-      <section class="room" id="about" aria-labelledby="about-title">
-        <div class="wrap about-grid">
-          <figure class="about-photo" data-reveal>
-            <picture>
-              <source type="image/webp" srcset="/assets/photo/jack-live-close-720.webp 720w, /assets/photo/jack-live-close-full.webp 853w" sizes="(max-width: 860px) 100vw, 30vw" />
-              <img src="/assets/photo/jack-live-close-720.jpg" width="720" height="1080" loading="lazy" decoding="async" alt="Close-up of Jack mid-song, tattooed forearm across a sunburst guitar, lit in blue and amber" />
-            </picture>
-          </figure>
-          <div class="about-copy">
-            <p class="kicker"><span class="num">04</span> Skills &amp; experience</p>
-            <h2 class="h-xl" id="about-title">Product thinking. <em>Creative execution</em>.</h2>
-            <p>My background combines creative media production, over a decade of hospitality experience and independent technology development. I draw on real operational problems when designing practical digital products.</p>
-            <p>My work spans product design, AI-assisted software development, Unity game development, web interfaces, music and writing. I define the product direction, coordinate development tools, test builds and refine the results.</p>
-            <p>My approach is to move from a clear problem to a working product, test it in real workflows and refine it. My ambition is to develop a sustainable independent software and creative business, grounded in useful products rather than speculative promises.</p>
-            <div class="skills-grid" aria-label="Core capabilities">
-              <div><span>01 / Product</span><strong>Product &amp; UX design</strong><p>Requirements, interface design, workflows and prototypes.</p></div>
-              <div><span>02 / Technology</span><strong>AI-assisted development</strong><p>Web tools, native app prototypes, Unity and development automation.</p></div>
-              <div><span>03 / Delivery</span><strong>Testing &amp; release</strong><p>Iterative QA, version control, deployment and update tooling.</p></div>
-              <div><span>04 / Creative</span><strong>Brand &amp; media</strong><p>Visual identity, music production, writing and worldbuilding.</p></div>
-            </div>
-            <ul class="timeline about-details" aria-label="Background">
-              <li><strong>10+ Years in Hospitality</strong><span>Experience managing restaurants, bars and hospitality venues across Suffolk and Sussex, including award-winning gastropubs and beachside venues.</span></li>
-              <li><strong>Creative Media Production — Distinction</strong><span>Suffolk New College, 2016.</span></li>
-            </ul>
-            <div class="actions cv-options">
-              <div>
-                <a class="link" href="/assets/docs/jack-ormondroyd-cv.pdf" data-doc="cvPdf" aria-label="Hospitality &amp; Management CV (PDF)">Hospitality &amp; Management CV</a>
-                <p>Venue operations, leadership, team development and customer experience.</p>
-              </div>
-              <div>
-                <a class="link" href="/assets/docs/Jack_Ormondroyd_Creative_Technology_CV.pdf" aria-label="Creative Technology &amp; Games CV (PDF)">Creative Technology &amp; Games CV</a>
-                <p>AI-assisted development, game creation, visual design and software testing.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
       <!-- Contact --------------------------------------------------------- -->
       <section class="contact" id="contact" aria-labelledby="contact-title">
         <div class="wrap">
-          <p class="kicker">Get in touch</p>
-          <h2 class="visually-hidden" id="contact-title">Contact</h2>
-          <p data-cms="homepage.contact.body">For product enquiries, creative collaborations and commercial discussions about my work.</p>
+          <p class="kicker">Business enquiries</p>
+          <h2 class="h-xl" id="contact-title">Let’s discuss opportunities.</h2>
+          <p data-cms="homepage.contact.body">Open to product feedback, early-user conversations, commercial partnerships and discussions with people interested in independent software.</p>
           <a class="contact-mail" href="mailto:hello@raskyjack.com" data-contact-email>hello@raskyjack.com</a>
         </div>
       </section>
@@ -457,7 +491,7 @@ body::before { opacity:.025; }
       <div class="wrap">
         <a class="brand" href="/" aria-label="Rasky, home"><span class="brand-mark" aria-hidden="true"></span></a>
         <nav aria-label="Footer">
-          <a href="/#building">Portfolio</a>
+          <a href="/#building">Products</a><a href="/#strategy">Strategy</a>
           <a href="/raskys/">Concepts</a>
           <a href="/music/">Music</a>
           <a href="/shnork/">Shnork</a>
@@ -469,6 +503,5 @@ body::before { opacity:.025; }
     </footer>
 
     <script src="/script.js" defer></script>
-    <script src="/theatre/launch.js?v=20261009i" defer></script>
   </body>
 </html>
