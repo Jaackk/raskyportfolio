@@ -1,9 +1,9 @@
 {
-  "label": "Raskys",
-  "headline": "Not just somewhere to *drink*.",
-  "description": "Raskys is the venue I want to open: cocktails, wine, live music and the kind of service that makes people feel remembered. One day, somewhere warm and beachside. It doesn't exist yet. The plan does.",
+  "label": "Raskys · Concept design",
+  "headline": "Exploring the art of *hospitality*.",
+  "description": "Raskys is a hospitality and entertainment concept exploring cocktails, wine, live music and thoughtful service. It is a design study, not an operating venue or committed opening.",
   "button": {
-    "label": "Explore Raskys",
+    "label": "Explore the concept",
     "href": "/raskys/"
   },
   "blueprintImage": {
@@ -11,14 +11,14 @@
     "alt": "Light architectural blueprint for the Raskys venue concept"
   },
   "businessPlanPdf": "assets/docs/raskys-business-plan.pdf?v=20261009g",
-  "pageHeadline": "A future venue brand with soul.",
-  "pageDescription": "One day, somewhere warm and beachside. Raskys is a future venue concept: quality drinks, live music, events, warm service and a rooftop atmosphere. No fixed location and nothing built yet.",
+  "pageHeadline": "A hospitality brand concept",
+  "pageDescription": "An exploratory hospitality and entertainment design study, with draft menus, venue visualisations and service ideas. No fixed location or opening commitment.",
   "pagePrimaryButton": {
     "label": "Discuss Raskys",
     "href": "mailto:hello@raskyjack.com"
   },
   "businessPlanButton": {
-    "label": "Early concept plan",
+    "label": "Early concept study",
     "href": "/assets/docs/raskys-business-plan.pdf?v=20261009g",
     "external": true
   },
@@ -37,11 +37,11 @@
     },
     {
       "title": "A brand that travels",
-      "description": "Built to work in the right location, not just one street."
+      "description": "An exploration of a consistent brand identity adaptable to different locations."
     }
   ],
   "vision": {
-    "title": "Where it could go",
+    "title": "Destination concept",
     "description": "A larger venue with a restaurant, several bars, live stages, a rooftop, boutique bowling, casino-style games and space for private events.",
     "quote": "\"Great venues are not just built. They're felt.\"",
     "images": [
