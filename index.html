@@ -3,10 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>Rasky: Jack Ormondroyd — hospitality, music and software</title>
+    <title>Jack Ormondroyd | Software, creative technology &amp; design</title>
     <meta name="description" content="Jack Ormondroyd, aka Rasky. Independent creative portfolio spanning software, games, music and hospitality concept design." />
     <link rel="canonical" href="https://raskyjack.com/" />
-    <meta name="theme-color" content="#f3eee5" />
+    <meta name="theme-color" content="#f7f4ee" />
+    <meta name="robots" content="noindex, nofollow" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Rasky" />
     <meta property="og:title" content="Rasky: Jack Ormondroyd" />
@@ -38,6 +39,38 @@
 .feature-copy p { line-height:1.7; }
 .worlds a { transition:background .2s ease; }
 .worlds a:hover { background:rgba(120,120,100,.06); }
+
+/* Portfolio-first visual direction; original room layouts and assets remain. */
+:root { --paper:#f8f6f0; --paper-2:#eeeee7; --ink:#17251f; --ink-2:#3f4c44; --ink-3:#626b63; --line:rgba(23,37,31,.14); --line-strong:rgba(23,37,31,.28); --night:#18241e; --neon:#e1ad84; --neon-soft:#f3c7a2; --header-h:76px; }
+body::before { opacity:.025; }
+.site-header.is-solid { background:rgba(248,246,240,.96); }
+.site-header.on-dark-zone.is-solid { background:rgba(24,36,30,.96); }
+.site-header.is-hidden { transform:none; }
+.hero .display { font-size:clamp(2.65rem,5.3vw,5.45rem); letter-spacing:-.045em; }
+.hero .display em { color:#42664f; }
+.hero-grid { align-items:center; }
+.hero-photo { margin:0; }
+.hero-photo img { box-shadow:0 24px 65px -28px rgba(23,37,31,.35); }
+.portfolio-hero-actions { margin-top:30px; }
+.portfolio-category { text-transform:uppercase; letter-spacing:.13em; font-size:.72rem; font-weight:600; color:var(--ink-3); margin:16px 0 8px; }
+.portfolio-feature { align-items:center; gap:clamp(26px,4.8vw,72px); }
+.portfolio-feature .feature-copy .h-lg { margin-top:8px; }
+.portfolio-shot { margin:0; }
+.portfolio-shot .shot { background:#e4e8df; border:1px solid var(--line); border-radius:12px; overflow:hidden; padding:12px; box-shadow:0 18px 45px -30px rgba(23,37,31,.32); }
+.portfolio-shot img { width:100%; height:auto; border-radius:7px; }
+.portfolio-subhead { border-top:1px solid var(--line); padding:40px 0 24px; }
+.portfolio-subhead .kicker { margin-bottom:12px; color:var(--ink-3); }
+.skills-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; margin:28px 0; }
+.skills-grid>div { padding:18px; border:1px solid var(--line); border-radius:8px; background:rgba(255,255,255,.45); }
+.skills-grid span { display:block; color:var(--ink-3); font-size:.69rem; letter-spacing:.12em; text-transform:uppercase; margin-bottom:9px; }
+.skills-grid strong { display:block; font-size:1rem; line-height:1.25; }
+.skills-grid p { margin:7px 0 0; font-size:.86rem; line-height:1.5; color:var(--ink-2); }
+.room--raskys .concept-figure img { border-radius:6px; }
+.worlds { margin-top:clamp(42px,5vw,78px); }
+.worlds a:hover { background:rgba(66,102,79,.055); }
+.contact { border-top:1px solid var(--line); }
+@media(max-width:860px){ .portfolio-feature { grid-template-columns:1fr; } .portfolio-feature .feature-media { order:0; } .portfolio-hero-actions { margin-top:22px; } .skills-grid>div { padding:14px; } .hero .display br { display:none; } }
+@media(max-width:420px){ .skills-grid { grid-template-columns:1fr; } }
 </style>
     <link rel="stylesheet" href="/theatre/invitation.css?v=20261009i" />
     <script>document.documentElement.classList.add("js");</script>
@@ -62,10 +95,10 @@
           <span class="brand-name">Jack Ormondroyd</span>
         </a>
         <nav class="nav" aria-label="Primary">
-          <a href="#raskys">Raskys</a>
-          <a href="#building">Building</a>
+          <a href="#building">Portfolio</a>
+          <a href="#raskys">Concepts</a>
           <a href="/music/">Music</a>
-          <a href="#about">About</a>
+          <a href="#about">Skills &amp; about</a>
           <a class="nav-cta" href="#contact">Get in touch</a>
         </nav>
         <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu" data-menu-open>
@@ -80,10 +113,10 @@
         <button class="menu-close" type="button" data-menu-close>Close <span class="x" aria-hidden="true"></span></button>
       </div>
       <ol>
-        <li><a href="#raskys">Raskys <small>hospitality concept</small></a></li>
-        <li><a href="#building">Building <small>software &amp; tools</small></a></li>
+        <li><a href="#building">Portfolio <small>software &amp; games</small></a></li>
+        <li><a href="#raskys">Concepts <small>hospitality &amp; design</small></a></li>
         <li><a href="/music/">Music <small>Raskyjack</small></a></li>
-        <li><a href="#about">About</a></li>
+        <li><a href="#about">Skills &amp; about</a></li>
         <li><a href="#contact">Get in touch</a></li>
       </ol>
       <div class="menu-sheet__foot">
@@ -98,9 +131,10 @@
         <div class="wrap">
           <div class="hero-grid">
             <div>
-              <p class="kicker" data-cms="homepage.hero.label">Jack Ormondroyd, aka Rasky</p>
-              <h1 class="display" id="hero-title" data-cms-rich="homepage.hero.headline">Ideas into <em>working products</em>.</h1>
-              <p class="lede" data-cms="homepage.hero.body">I develop software, interactive experiences and music, drawing on more than a decade of hospitality experience. Explore my working products, prototypes and creative concepts.</p>
+              <p class="kicker" data-cms="homepage.hero.label">Independent portfolio &middot; Jack Ormondroyd</p>
+              <h1 class="display" id="hero-title" data-cms-rich="homepage.hero.headline">Building useful software.<br />Creating <em>new worlds</em>.</h1>
+              <p class="lede" data-cms="homepage.hero.body">I develop digital products, games and creative experiences using AI-assisted development, product design and hands-on testing. Explore the work, the prototypes and the ideas behind them.</p>
+              <div class="actions portfolio-hero-actions"><a class="btn btn--solid" href="#building">Explore selected work <span class="arrow" aria-hidden="true">&rarr;</span></a><a class="btn" href="#about">Skills &amp; background</a></div>
               <div class="theatre-invitation" data-theatre-invitation hidden>
                 <p>Don’t feel like scrolling? <em>I’ll do the driving.</em></p>
                 <button type="button" data-theatre-launch><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1 11 6 2 11Z" fill="currentColor"/></svg> Theatre Mode</button>
@@ -118,83 +152,43 @@
           </div>
 
           <ol class="worlds" aria-label="What's here">
-            <li><a href="#raskys" data-world="raskys"><span class="num">01</span><strong>Raskys <span class="arrow" aria-hidden="true">&rarr;</span></strong><span class="desc">Hospitality and entertainment concept.</span></a></li>
-            <li><a href="#building" data-world="build"><span class="num">02</span><strong>Building <span class="arrow" aria-hidden="true">&rarr;</span></strong><span class="desc">Software, games and practical digital tools.</span></a></li>
+            <li><a href="#building" data-world="build"><span class="num">01</span><strong>Portfolio <span class="arrow" aria-hidden="true">&rarr;</span></strong><span class="desc">Working tools, game development and prototypes.</span></a></li>
+            <li><a href="#raskys" data-world="raskys"><span class="num">02</span><strong>Concepts <span class="arrow" aria-hidden="true">&rarr;</span></strong><span class="desc">Raskys: hospitality and entertainment design.</span></a></li>
             <li><a href="#music" data-world="music"><span class="num">03</span><strong>Raskyjack <span class="arrow" aria-hidden="true">&rarr;</span></strong><span class="desc">Songs I write, play and release.</span></a></li>
           </ol>
         </div>
       </section>
 
-      <!-- 01 Raskys ------------------------------------------------------- -->
-      <section class="room room--raskys on-dark" id="raskys" aria-labelledby="raskys-title" data-dark>
-        <div class="wrap">
-          <div class="raskys-head">
-            <div>
-              <p class="kicker"><span class="num">01</span> <span data-cms="raskys.label">Raskys</span></p>
-              <h2 class="h-xl" id="raskys-title" data-cms-rich="raskys.headline">Exploring the art of <em>hospitality</em>.</h2>
-            </div>
-            <p class="lede" data-cms="raskys.description" data-reveal>Raskys is a hospitality and entertainment concept exploring cocktails, wine, live music and thoughtful service. It is a design study, not an operating venue or committed opening.</p>
-          </div>
-
-          <figure class="concept-figure" data-reveal>
-            <picture>
-              <source type="image/webp" srcset="/assets/optimized/raskys-hero-venue.webp" />
-              <img src="/assets/optimized/raskys-hero-venue.jpg" width="1400" height="933" loading="lazy" decoding="async" alt="Concept visualisation of a Raskys venue at night: a curved frontage with a red neon Raskys sign, Casino, Club and Bowling signage, and warm light through tall windows" />
-            </picture>
-            <span class="concept-badge">Concept visualisation</span>
-            <figcaption>
-              <span>How Raskys could look at full size: club, casino-style games and bowling under one sign.</span>
-              <span>A render, not a photograph. Raskys hasn't been built.</span>
-            </figcaption>
-          </figure>
-
-          <div class="phases">
-            <div class="phase" data-reveal>
-              <p class="meta">Boutique concept</p>
-              <h3 class="h-md">A cocktail and wine bar with a stage</h3>
-              <p>Signature cocktails, carefully chosen wine, seasonal menus, live music, DJs, tastings and mixology classes, with seating that gets people talking. A coastal setting is one possible design direction.</p>
-            </div>
-            <div class="phase" data-reveal="2">
-              <p class="meta" data-cms="raskys.vision.title">Destination concept</p>
-              <h3 class="h-md">A destination</h3>
-              <p data-cms="raskys.vision.description">A larger venue with a restaurant, several bars, live stages, a rooftop, boutique bowling, casino-style games and space for private events.</p>
-            </div>
-          </div>
-
-          <div class="menu-card" data-reveal>
-            <div>
-              <h3 class="h-md">From the draft menu</h3>
-              <p class="meta" style="margin-top:14px">A sample menu developed as part of the concept.</p>
-              <div class="actions">
-                <a class="link" href="/raskys/#menu">Explore the draft menu <span class="arrow" aria-hidden="true">&rarr;</span></a>
-              </div>
-            </div>
-            <ul class="drinks">
-              <li><strong>Rasky Maria</strong><span>Vodka, tomato, lime, roasted red pepper, hot sauce</span></li>
-              <li><strong>Raskarita</strong><span>Silver tequila, orange liqueur, lime, fresh mango</span></li>
-              <li><strong>Ye Old Rask</strong><span>Bourbon or rye, sugar, Angostura, orange peel</span></li>
-              <li><strong>Pina Raskalada</strong><span>Coconut rum, pineapple, lime, soda</span></li>
-              <li><strong>Raskberry Delight</strong><span>Gin, raspberry liqueur, lemon, soda</span></li>
-              <li><strong>Charming Rask</strong><span>Champagne, raspberry liqueur, lemon</span></li>
-            </ul>
-          </div>
-
-          <div class="actions">
-            <a class="btn btn--solid" href="/raskys/" data-cms-link="raskys.button">Explore Raskys <span class="arrow" aria-hidden="true">&rarr;</span></a>
-            <a class="link" href="/assets/docs/raskys-business-plan.pdf?v=20261009g" data-doc="raskysBusinessPlanPdf">Read the concept study (PDF)</a>
-          </div>
-        </div>
-      </section>
-
-      <!-- 02 Building ----------------------------------------------------- -->
+      <!-- 01 Portfolio ----------------------------------------------------- -->
       <section class="room room--paper-2" id="building" aria-labelledby="building-title">
         <div class="wrap">
           <div class="section-head">
-            <p class="kicker"><span class="num">02</span> Things I'm building</p>
-            <h2 class="h-xl" id="building-title">Practical problems. <em>Digital solutions</em>.</h2>
-            <p class="lede">A selection of working tools, interactive prototypes and development projects, with their current status clearly identified.</p>
+            <p class="kicker"><span class="num">01</span> Selected work</p>
+            <h2 class="h-xl" id="building-title">From idea to <em>implementation</em>.</h2>
+            <p class="lede">A portfolio of software, games and interactive products. Each project is presented at its actual stage of development — from live tools to prototypes.</p>
           </div>
 
+          <article class="feature portfolio-feature" aria-labelledby="etsycalc-title" data-reveal>
+            <figure class="feature-media portfolio-shot"><a class="shot" href="/etsycalc/"><img src="/assets/optimized/etsycalc-screenshot.webp" loading="lazy" decoding="async" alt="Existing EtsyCalc calculator interface" /></a><figcaption class="caption">EtsyCalc &middot; Existing product interface</figcaption></figure>
+            <div class="feature-copy">
+              <span class="tag status--live">Live web tool</span><p class="portfolio-category">01 / E-commerce utility</p>
+              <h3 class="h-lg" id="etsycalc-title">EtsyCalc</h3>
+              <p>A practical profit calculator for UK Etsy sellers, designed to make fees, shipping costs and estimated margins easier to understand before setting a price.</p>
+              <dl class="qa"><div><dt>Work</dt><dd>Product design, web development and calculation logic.</dd></div><div><dt>Delivery</dt><dd>Public website with supporting guides, search optimisation and analytics.</dd></div></dl>
+              <div class="actions"><a class="btn btn--solid" href="/etsycalc/">Open live tool <span class="arrow" aria-hidden="true">&rarr;</span></a></div>
+            </div>
+          </article>
+          <article class="feature feature--flip portfolio-feature" aria-labelledby="shnork-game-title" data-reveal>
+            <figure class="feature-media portfolio-shot"><a class="shot" href="/shnorkgame/"><img src="/theatre/assets/v2/shnork-environment-poster.jpg" loading="lazy" decoding="async" alt="Existing Shnorkscape environment footage still" /></a><figcaption class="caption">Shnorkscape &middot; Development footage still</figcaption></figure>
+            <div class="feature-copy">
+              <span class="tag status--wip">Game in development</span><p class="portfolio-category">02 / Interactive worlds</p>
+              <h3 class="h-lg" id="shnork-game-title">In the Shadow of a Shnork</h3>
+              <p>An independent Unity fantasy game developed from my original illustrated novel, bringing worldbuilding, exploration, combat and progression into an interactive experience.</p>
+              <dl class="qa"><div><dt>Work</dt><dd>Creative direction, gameplay design, AI-assisted development and testing.</dd></div><div><dt>Tools</dt><dd>Unity, C#, development tooling and a dedicated Windows update launcher.</dd></div></dl>
+              <div class="actions"><a class="btn btn--solid" href="/shnorkgame/">Explore the game <span class="arrow" aria-hidden="true">&rarr;</span></a><a class="link" href="/shnork/">The original story</a></div>
+            </div>
+          </article>
+          <div class="portfolio-subhead"><p class="kicker">Applied software</p><h3 class="h-md">Tools for real operational problems.</h3></div>
           <article class="feature feature--preorders" aria-labelledby="rockwater-title" data-reveal>
             <figure class="feature-media preorder-previews">
               <div class="preorder-preview-stack">
@@ -258,7 +252,7 @@
           </article>
 
           <div class="index-head">
-            <h3 class="h-md">Additional projects</h3>
+            <h3 class="h-md">Project directory</h3>
             <p class="meta">Further software, experiments and design work.</p>
           </div>
           <ul class="project-index" data-project-index>
@@ -273,6 +267,67 @@
             <p>I use AI-assisted development tools to bring ideas to life, from Java-based multiplayer RPG systems and Unity games to interactive experiences, mobile applications and creative software. I shape the ideas, direct the tools, and test and refine what we build.</p>
             <a class="link" href="/assets/docs/Jack_Ormondroyd_Creative_Technology_CV.pdf">View Creative Technology &amp; Games CV (PDF)</a>
           </article>
+        </div>
+      </section>
+
+      <!-- 02 Concepts ------------------------------------------------------- -->
+      <section class="room room--raskys on-dark" id="raskys" aria-labelledby="raskys-title" data-dark>
+        <div class="wrap">
+          <div class="raskys-head">
+            <div>
+              <p class="kicker"><span class="num">02</span> <span data-cms="raskys.label">Raskys &middot; Concept design</span></p>
+              <h2 class="h-xl" id="raskys-title" data-cms-rich="raskys.headline">Exploring the art of <em>hospitality</em>.</h2>
+            </div>
+            <p class="lede" data-cms="raskys.description" data-reveal>Raskys is a hospitality and entertainment concept exploring cocktails, wine, live music and thoughtful service. It is a design study, not an operating venue or committed opening.</p>
+          </div>
+
+          <figure class="concept-figure" data-reveal>
+            <picture>
+              <source type="image/webp" srcset="/assets/optimized/raskys-hero-venue.webp" />
+              <img src="/assets/optimized/raskys-hero-venue.jpg" width="1400" height="933" loading="lazy" decoding="async" alt="Concept visualisation of a Raskys venue at night: a curved frontage with a red neon Raskys sign, Casino, Club and Bowling signage, and warm light through tall windows" />
+            </picture>
+            <span class="concept-badge">Concept visualisation</span>
+            <figcaption>
+              <span>How Raskys could look at full size: club, casino-style games and bowling under one sign.</span>
+              <span>A render, not a photograph. Raskys hasn't been built.</span>
+            </figcaption>
+          </figure>
+
+          <div class="phases">
+            <div class="phase" data-reveal>
+              <p class="meta">Boutique concept</p>
+              <h3 class="h-md">A cocktail and wine bar with a stage</h3>
+              <p>Signature cocktails, carefully chosen wine, seasonal menus, live music, DJs, tastings and mixology classes, with seating that gets people talking. A coastal setting is one possible design direction.</p>
+            </div>
+            <div class="phase" data-reveal="2">
+              <p class="meta" data-cms="raskys.vision.title">Destination concept</p>
+              <h3 class="h-md">A destination</h3>
+              <p data-cms="raskys.vision.description">A larger venue with a restaurant, several bars, live stages, a rooftop, boutique bowling, casino-style games and space for private events.</p>
+            </div>
+          </div>
+
+          <div class="menu-card" data-reveal>
+            <div>
+              <h3 class="h-md">From the draft menu</h3>
+              <p class="meta" style="margin-top:14px">A sample menu developed as part of the concept.</p>
+              <div class="actions">
+                <a class="link" href="/raskys/#menu">Explore the draft menu <span class="arrow" aria-hidden="true">&rarr;</span></a>
+              </div>
+            </div>
+            <ul class="drinks">
+              <li><strong>Rasky Maria</strong><span>Vodka, tomato, lime, roasted red pepper, hot sauce</span></li>
+              <li><strong>Raskarita</strong><span>Silver tequila, orange liqueur, lime, fresh mango</span></li>
+              <li><strong>Ye Old Rask</strong><span>Bourbon or rye, sugar, Angostura, orange peel</span></li>
+              <li><strong>Pina Raskalada</strong><span>Coconut rum, pineapple, lime, soda</span></li>
+              <li><strong>Raskberry Delight</strong><span>Gin, raspberry liqueur, lemon, soda</span></li>
+              <li><strong>Charming Rask</strong><span>Champagne, raspberry liqueur, lemon</span></li>
+            </ul>
+          </div>
+
+          <div class="actions">
+            <a class="btn btn--solid" href="/raskys/" data-cms-link="raskys.button">Explore Raskys <span class="arrow" aria-hidden="true">&rarr;</span></a>
+            <a class="link" href="/assets/docs/raskys-business-plan.pdf?v=20261009g" data-doc="raskysBusinessPlanPdf">Read the concept study (PDF)</a>
+          </div>
         </div>
       </section>
 
@@ -329,8 +384,8 @@
             <picture><source type="image/webp" srcset="/assets/optimized/shnork-cover.webp" /><img src="/assets/optimized/shnork-cover.jpg" width="1024" height="1536" loading="lazy" decoding="async" alt="" /></picture>
           </a>
           <div>
-            <p class="meta aside-label">On the side</p>
-            <h2 class="h-md" id="side-title">I'm also writing a novel: <em>In the Shadow of a Shnork</em>.</h2>
+            <p class="meta aside-label">Creative writing &amp; worldbuilding</p>
+            <h2 class="h-md" id="side-title">The story behind <em>In the Shadow of a Shnork</em>.</h2>
             <p class="aside-text">A fantasy story about a creature waking up in a forest that changes him. The first seven chapters are free to read.</p>
             <div class="actions aside-actions">
               <a class="link" href="/shnork/">About the book <span class="arrow" aria-hidden="true">&rarr;</span></a>
@@ -350,11 +405,17 @@
             </picture>
           </figure>
           <div class="about-copy">
-            <p class="kicker"><span class="num">04</span> About</p>
-            <h2 class="h-xl" id="about-title">Experience meets <em>creativity</em>.</h2>
-            <p>I've worked in hospitality for 10+ years, from pubs and restaurants in Suffolk to management roles on the south coast. My background spans venue operations, team leadership and customer experience.</p>
-            <p>The rest of my time goes on making things. Music as Raskyjack, games and interactive worlds, websites and software built with AI. Some ideas come from problems I’ve met at work; others simply from wanting to create something new. And when there’s time, I write.</p>
-            <p>Raskys is one example of my interest in hospitality design and brand development.</p>
+            <p class="kicker"><span class="num">04</span> Skills &amp; experience</p>
+            <h2 class="h-xl" id="about-title">Product thinking. <em>Creative execution</em>.</h2>
+            <p>My background combines creative media production, over a decade of hospitality experience and independent technology development. I draw on real operational problems when designing practical digital products.</p>
+            <p>My work spans product design, AI-assisted software development, Unity game development, web interfaces, music and writing. I define the product direction, coordinate development tools, test builds and refine the results.</p>
+            <p>My approach is to move from a clear problem or creative brief to a working demonstration, then iterate on the experience.</p>
+            <div class="skills-grid" aria-label="Core capabilities">
+              <div><span>01 / Product</span><strong>Product &amp; UX design</strong><p>Requirements, interface design, workflows and prototypes.</p></div>
+              <div><span>02 / Technology</span><strong>AI-assisted development</strong><p>Web tools, native app prototypes, Unity and development automation.</p></div>
+              <div><span>03 / Delivery</span><strong>Testing &amp; release</strong><p>Iterative QA, version control, deployment and update tooling.</p></div>
+              <div><span>04 / Creative</span><strong>Brand &amp; media</strong><p>Visual identity, music production, writing and worldbuilding.</p></div>
+            </div>
             <ul class="timeline about-details" aria-label="Background">
               <li><strong>10+ Years in Hospitality</strong><span>Experience managing restaurants, bars and hospitality venues across Suffolk and Sussex, including award-winning gastropubs and beachside venues.</span></li>
               <li><strong>Creative Media Production — Distinction</strong><span>Suffolk New College, 2016.</span></li>
@@ -378,7 +439,7 @@
         <div class="wrap">
           <p class="kicker">Get in touch</p>
           <h2 class="visually-hidden" id="contact-title">Contact</h2>
-          <p data-cms="homepage.contact.body">For project enquiries, collaborations and conversations about my work.</p>
+          <p data-cms="homepage.contact.body">For product enquiries, creative collaborations and commercial discussions about my work.</p>
           <a class="contact-mail" href="mailto:hello@raskyjack.com" data-contact-email>hello@raskyjack.com</a>
         </div>
       </section>
@@ -388,8 +449,8 @@
       <div class="wrap">
         <a class="brand" href="/" aria-label="Rasky, home"><span class="brand-mark" aria-hidden="true"></span></a>
         <nav aria-label="Footer">
-          <a href="/raskys/">Raskys</a>
-          <a href="/#building">Building</a>
+          <a href="/#building">Portfolio</a>
+          <a href="/raskys/">Concepts</a>
           <a href="/music/">Music</a>
           <a href="/shnork/">Shnork</a>
           <a href="/design/">Design</a>
