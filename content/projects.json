@@ -2,7 +2,7 @@
   "cards": [
     {
       "visible": true,
-      "order": 1,
+      "order": 3,
       "title": "EtsyCalc",
       "description": "A profit calculator for UK Etsy sellers: fees, shipping and the real margin.",
       "status": "Working tool",
@@ -15,7 +15,7 @@
     },
     {
       "visible": true,
-      "order": 2,
+      "order": 4,
       "title": "SportsPredict",
       "description": "A tennis prediction and analytics prototype.",
       "status": "Prototype",
@@ -28,23 +28,23 @@
     },
     {
       "visible": true,
-      "order": 3,
+      "order": 2,
       "title": "Motion Desk",
-      "description": "A workspace for creators to plan releases, campaigns and assets.",
-      "status": "Early",
+      "description": "A working native macOS app for media, post planning and creative projects.",
+      "status": "Pre-release",
       "statusKind": "early",
       "link": "/motiondesk/",
       "image": {
-        "src": "assets/optimized/motiondesk-screenshot.webp",
+        "src": "https://raw.githubusercontent.com/Jaackk/motiondesk/9b096fd983ce72cd3f59ac12bc97fc5b733a071b/screenshots/library.jpg",
         "alt": ""
       }
     },
     {
       "visible": true,
-      "order": 4,
+      "order": 1,
       "title": "Raskode",
-      "description": "My own AI tooling for automation and memory. A learning project.",
-      "status": "In progress",
+      "description": "A unified Windows workspace for AI development applications, projects and sessions.",
+      "status": "In development",
       "statusKind": "early",
       "link": "/raskode/",
       "image": {
