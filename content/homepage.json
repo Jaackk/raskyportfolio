@@ -1,8 +1,8 @@
 {
   "hero": {
     "label": "Independent portfolio · Jack Ormondroyd",
-    "headline": "Building useful software. Creating *new worlds*.",
-    "body": "I develop digital products, games and creative experiences using AI-assisted development, product design and hands-on testing. Explore the work, the prototypes and the ideas behind them.",
+    "headline": "Independent software. Creative technology. *Original worlds.*",
+    "body": "I build independent digital products, creative tools and games, combining product design, AI-assisted development and hands-on testing. My focus is turning useful working software into products people can rely on.",
     "primaryButton": {
       "label": "Explore selected work",
       "href": "#building"
@@ -14,30 +14,26 @@
     },
     "cards": [
       {
-        "title": "Raskys",
-        "label": "Hospitality concept",
-        "link": "/raskys/",
+        "title": "Raskode",
+        "label": "AI development workspace",
+        "link": "/raskode/"
+      },
+      {
+        "title": "Motion Desk",
+        "label": "Native macOS creator workspace",
+        "link": "/motiondesk/",
         "image": {
-          "src": "assets/optimized/raskys-hero-venue.jpg",
-          "alt": "Raskys concept venue exterior with club, casino and bowling signage"
+          "src": "https://raw.githubusercontent.com/Jaackk/motiondesk/9b096fd983ce72cd3f59ac12bc97fc5b733a071b/screenshots/library.jpg",
+          "alt": "Actual Motion Desk library"
         }
       },
       {
-        "title": "Raskyjack",
-        "label": "Music",
-        "link": "/music/",
+        "title": "EtsyCalc",
+        "label": "Live seller utility",
+        "link": "/etsycalc/",
         "image": {
-          "src": "assets/optimized/raskyjack-performance-hero.jpg",
-          "alt": "Jack performing guitar live as Raskyjack"
-        }
-      },
-      {
-        "title": "More Projects",
-        "label": "Products & Projects",
-        "link": "#selected-work",
-        "image": {
-          "src": "assets/optimized/motiondesk-screenshot.jpg",
-          "alt": "Motion Desk creator operating system screenshot"
+          "src": "assets/optimized/etsycalc-screenshot.webp",
+          "alt": "EtsyCalc interface"
         }
       }
     ]
@@ -66,7 +62,7 @@
   ],
   "contact": {
     "headline": "Get in touch",
-    "body": "For product enquiries, creative collaborations and commercial discussions about my work.",
+    "body": "For product feedback, early-user enquiries, creative collaborations and commercial discussions about my independent software and games.",
     "buttonLabel": "Send Message"
   }
 }
