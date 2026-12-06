@@ -1,11 +1,11 @@
 {
   "hero": {
-    "label": "Jack Ormondroyd, aka Rasky",
-    "headline": "Hospitality by trade. Songs, software and a venue of my own in the *making*.",
-    "body": "I've worked in pubs, bars and restaurants for years. Outside of that I write songs and build software, and I'm planning a venue of my own. This is where all of it lives.",
+    "label": "Independent portfolio · Jack Ormondroyd",
+    "headline": "Building useful software. Creating *new worlds*.",
+    "body": "I develop digital products, games and creative experiences using AI-assisted development, product design and hands-on testing. Explore the work, the prototypes and the ideas behind them.",
     "primaryButton": {
-      "label": "Explore Raskys",
-      "href": "/raskys/"
+      "label": "Explore selected work",
+      "href": "#building"
     },
     "secondaryButton": {
       "label": "Explore Music",
@@ -15,7 +15,7 @@
     "cards": [
       {
         "title": "Raskys",
-        "label": "Venue Vision",
+        "label": "Hospitality concept",
         "link": "/raskys/",
         "image": {
           "src": "assets/optimized/raskys-hero-venue.jpg",
@@ -45,7 +45,7 @@
   "coreVentures": [
     {
       "title": "Raskys",
-      "description": "A future hospitality venue concept built around premium service, quality drinks, live music, community, events and atmosphere.",
+      "description": "An exploratory hospitality and entertainment concept, not an operating venue or planned opening.",
       "buttonLabel": "Explore Raskys",
       "link": "/raskys/",
       "image": {
@@ -65,8 +65,8 @@
     }
   ],
   "contact": {
-    "headline": "Say hello",
-    "body": "For Raskys, music, a project, or something that doesn't fit any of those.",
+    "headline": "Get in touch",
+    "body": "For product enquiries, creative collaborations and commercial discussions about my work.",
     "buttonLabel": "Send Message"
   }
 }
