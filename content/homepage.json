@@ -1,16 +1,15 @@
 {
   "hero": {
-    "label": "Independent portfolio · Jack Ormondroyd",
-    "headline": "Independent software. Creative technology. *Original worlds.*",
-    "body": "I build independent digital products, creative tools and games, combining product design, AI-assisted development and hands-on testing. My focus is turning useful working software into products people can rely on.",
+    "label": "JACK ORMONDROYD / INDEPENDENT PRODUCT DEVELOPMENT",
+    "headline": "Building independent digital *products.*",
+    "body": "I develop software for real workflows, from AI development and creator tools to e-commerce utilities and original games. My focus is improving working products, validating demand and building a sustainable digital business.",
     "primaryButton": {
-      "label": "Explore selected work",
+      "label": "Explore products",
       "href": "#building"
     },
     "secondaryButton": {
-      "label": "Explore Music",
-      "href": "/music/",
-      "external": true
+      "label": "Discuss opportunities",
+      "href": "#contact"
     },
     "cards": [
       {
@@ -61,8 +60,8 @@
     }
   ],
   "contact": {
-    "headline": "Get in touch",
-    "body": "For product feedback, early-user enquiries, creative collaborations and commercial discussions about my independent software and games.",
+    "headline": "Let’s discuss opportunities.",
+    "body": "Open to product feedback, early-user conversations, commercial partnerships and discussions with people interested in independent software.",
     "buttonLabel": "Send Message"
   }
 }
